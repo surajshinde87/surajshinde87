@@ -1,134 +1,109 @@
-# 💫 Hi 👋, I'm Suraj Shinde
-**A passionate Software Developer || Java FullStack || MERN Stack**
 
-Email Me 👉 ✉️ **surajpshinde8767@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+# Hi 👋, I'm Suraj Shinde
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/surajshinde_87) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/surajshinde87)  [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/surajshinde_87) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:surajpshinde8767@gmail.com) 
-<!-- Snake Game Repo View -->
+### Full Stack Software Developer proficient in Java
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+I build scalable web applications using Java, Spring Boot, React.js, and modern web technologies. I enjoy solving real-world problems, developing reliable backend systems, and creating intuitive frontend experiences.
 
-## 💻 Tech Stack
-
-### 🧑‍💻 Programming Languages  
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?&logo=python&logoColor=ffdd54)
+- 💼 Software Developer at Dakshabhi IT Solutions Pvt. Ltd.
+- 🔭 Working on Electronic Visa (ESTA & ETA) systems and a modular, multi-tenant Unified ERP platform.
+- 🌱 Exploring Spring AI, Microservices, and scalable application architecture.
+- 💬 Interested in Java, Spring Boot, React.js, REST APIs, and full-stack development.
+- 📫 Reach me at: **surajpshinde8767@gmail.com**
 
 ---
 
-### 🌐 Frontend  
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?&logo=react&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?&logo=tailwind-css&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next-black?&logo=next.js&logoColor=white)
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://linkedin.com/in/surajshinde87)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?logo=googlechrome)](https://surajshindeportfolio.netlify.app)
+[![Hashnode](https://img.shields.io/badge/Hashnode-Blog-2962FF?logo=hashnode)](https://hashnode.com/@surajshinde)
+[![X](https://img.shields.io/badge/X-Follow-black?logo=x)](https://x.com/surajshinde_87)
+[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:surajpshinde8767@gmail.com)
 
 ---
 
-### 🛠️ Backend  
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?&logo=express&logoColor=%2361DAFB)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?&logo=socket.io&badgeColor=010101)
-![Spring](https://img.shields.io/badge/Spring-%236DB33F.svg?&logo=spring&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-%2359666C.svg?&logo=hibernate&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-%23C71A36.svg?&logo=apachemaven&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-%2302303A.svg?&logo=gradle&logoColor=white)
+## 💻 Technical Skills
+
+### Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
+### Backend Development
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?logo=hibernate&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?logo=redux&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+
+### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+
+### Security & Messaging
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?logo=keycloak&logoColor=white)
+![OAuth2](https://img.shields.io/badge/OAuth2-3C3C3C)
+![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
+
+### DevOps, Testing & Tools
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit5-25A162?logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78C257)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
 
 ---
 
-### 🗃️ Databases  
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?&logo=mysql&logoColor=white)
+## 💼 Professional Experience
 
----
+### Software Developer — Dakshabhi IT Solutions Pvt. Ltd.
+**February 2026 – Present**
 
-### 🧪 Testing & Quality Assurance  
-![JUnit](https://img.shields.io/badge/JUnit-25A162?&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-78C257?&logo=java&logoColor=white)
-
----
-
-### 🔄 CI/CD & Code Quality  
-![CI/CD](https://img.shields.io/badge/CI%2FCD-0A0A0A?&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?&logo=jenkins&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?&logo=sonarqube&logoColor=white)
-
----
-
-### 📦 Libraries & Tools  
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?&logo=Canva&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?&logo=greensock&logoColor=black)
-![Framer Motion](https://img.shields.io/badge/framer--motion-%23121011.svg?&logo=framer&logoColor=white)
-
----
-
-### ☁️ Cloud & Deployment  
-![Render](https://img.shields.io/badge/Render-46E3B7.svg?&logo=render&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?&logo=netlify&logoColor=#00C7B7)
-![Cloudinary](https://img.shields.io/badge/cloudinary-0A2540?&logo=cloudinary&logoColor=white)
-![Razorpay](https://img.shields.io/badge/razorpay-%2300C4CC.svg?&logo=razorpay&logoColor=white)
-
----
-
-### 🧰 DevOps & Tools  
-![Git](https://img.shields.io/badge/git-%23F05033.svg?&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?&logo=gitlab&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?&logo=postman&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?&logo=docker&logoColor=white)
-
-
----
-## 💼 Experience
-
-### 🧑‍💻 Jr. Software Developer – Dakshabhi IT Solutions Pvt. Ltd.
-
-**Feb 2026 – Present | Full-Time**
-
-Key Contributions:
-- Developing and maintaining Electronic Travel Authorization (ESTA & ETA) visa processing systems using Java Spring Boot and React.js.
-- Building secure and scalable backend services, REST APIs, and business workflows for visa application management.
-- Designing, optimizing, and maintaining SQL databases to ensure high performance, data integrity, and secure storage of applicant information.
-- Implementing and managing CI/CD pipelines with Jenkins, automating build, testing, and deployment processes to improve development efficiency.
-- Collaborating with cross-functional teams using Git and modern development practices to streamline code reviews, version control, and project delivery.
-- Enhancing application performance, debugging production issues, and ensuring system reliability through continuous monitoring and optimization.
-- Integrating third-party services and APIs to support document verification, application tracking, and automated processing workflows.
-
-**Tech Stack Used:**
-Java, Spring Boot, React.js, SQL, REST APIs, Jenkins, Git, CI/CD, HTML, CSS, JavaScript
-
-### 🧑‍💻 Software Intern – PRYM Aerospace Pvt. Ltd.  
-**Oct 2024 – Jan 2025 (On Site)**    
+Working across Electronic Visa (ESTA & ETA) systems and a multi-tenant, modular Unified ERP platform.
 
 **Key Contributions:**
-- Contributed to the development of an **AI-based crop advisory platform** by integrating APIs for real-time weather and soil data (EOS, Meteomatics).
-- Worked on building and improving **backend APIs** using **Node.js**, **Express.js**, and **MongoDB**, with secure JWT authentication.
-- Developed reusable **React.js components** and integrated them with backend endpoints to ensure seamless user experiences.
-- Conducted API research, designed response handling logic, and built scalable modules to support field-level agricultural data processing.
-- Collaborated closely with the team to implement real-world features like **NDVI visualization**, **field creation**, and **dynamic data fetching**.
-- Wrote clean, maintainable code with version control using **Git** and deployed apps on **Render** and **Netlify**.
+- Developing and enhancing Electronic Visa systems, handling client requirements, coordinating issues, and implementing requested changes.
+- Contributing to a shared Generic ERP core and installable industry-specific applications through an ERP Store.
+- Working on ERP modules including CRM, finance, invoicing, document management, notifications, and reporting.
+- Developing modular backend components using Java, Spring Boot, Spring Modulith, Spring Data JPA, and Hibernate.
+- Working with PostgreSQL, Flyway migrations, Keycloak, OIDC, and Spring Security OAuth2.
+- Contributing to messaging, caching, AI integration, testing, CI/CD, and deployment workflows.
 
-**Tech Stack Used**:  
-Python, React.js, Node.js, Express.js, MongoDB, JWT, REST APIs, Git, Postman
+**Technologies:** Java, Spring Boot, React.js, TypeScript, PostgreSQL, MySQL, Keycloak, RabbitMQ, Redis, Docker, Jenkins.
+
+### Software Intern — PRYM Aerospace Pvt. Ltd.
+**October 2024 – January 2025**
+
+Contributed to Crop Pilot, an AI/ML-based crop advisory platform.
+
+- Developed reusable frontend components using React.js.
+- Contributed to backend APIs using Node.js, Express.js, and MongoDB.
+- Integrated external data sources including EOS and Meteomatics.
+- Worked on features such as field creation, NDVI visualization, and dynamic data fetching.
+- Implemented JWT-based authentication and worked with Git, Render, and Netlify.
+
+**Technologies:** React.js, Node.js, Express.js, MongoDB, Python, JWT, REST APIs.
 
 ---
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=surajshinde87&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=surajshinde87&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=surajshinde87&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+## 🤝 Let's Connect
 
----
-[![](https://visitcount.itsvg.in/api?id=surajshinde87&icon=0&color=4)](https://visitcount.itsvg.in)
+I'm always interested in learning, collaborating, and building meaningful software solutions.
 
+Feel free to explore my repositories and connect with me!
+
+⭐ Thanks for visiting my profile!
